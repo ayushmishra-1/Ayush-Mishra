@@ -1,0 +1,6 @@
+{
+  "name": "RPW Cricket",
+  "description": "Where Passion Meets the Pitch - A complete online cricket portal featuring player archives, official rules, schedules, and live-style rankings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
